@@ -1,21 +1,123 @@
 <!DOCTYPE html>
+<!doctype html>
 <html lang="nl">
-	
 <head>
-	<meta charset="UTF-8">
-	<meta name="author" content="jouw naam">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	
-	<title>Howdy FED2526</title>
-	
-	<link href="styles/style.css" rel="stylesheet">
-	<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>de Bijenkorf – Utrecht</title>
 </head>
-
 <body>
-	<h1>Howdy FED2526</h1>
 
-	<script defer src="scripts/script.js"></script>
+  <header>
+    <a href="/">de Bijenkorf</a>
+    <nav>
+      <a href="/dames">Dames</a>
+      <a href="/heren">Heren</a>
+      <a href="/wonen">Wonen</a>
+      <a href="/cosmetica">Cosmetica</a>
+      <a href="/merken">Merken</a>
+      <a href="/sale">Sale</a>
+    </nav>
+  </header>
+
+  <p>
+    <a href="/">Home</a> &gt; <a href="/winkels">Winkels</a> &gt; Utrecht
+  </p>
+
+  <main>
+    <h1>de Bijenkorf Utrecht</h1>
+    <p>Alles over de winkel in Utrecht: adres, openingstijden en services.</p>
+
+    <section>
+      <h2>Adres</h2>
+      <p>
+        Neude 1<br>
+        3512 AD Utrecht<br>
+        Nederland
+      </p>
+      <p><a href="#kaart">Bekijk op kaart</a></p>
+    </section>
+
+    <section>
+      <h2>Openingstijden</h2>
+      <table>
+        <tbody>
+          <tr><th>Maandag</th><td>10:00 – 19:00</td></tr>
+          <tr><th>Dinsdag</th><td>10:00 – 19:00</td></tr>
+          <tr><th>Woensdag</th><td>10:00 – 19:00</td></tr>
+          <tr><th>Donderdag</th><td>10:00 – 21:00</td></tr>
+          <tr><th>Vrijdag</th><td>10:00 – 21:00</td></tr>
+          <tr><th>Zaterdag</th><td>10:00 – 19:00</td></tr>
+          <tr><th>Zondag</th><td>12:00 – 18:00</td></tr>
+        </tbody>
+      </table>
+      <p><small>Tijden kunnen afwijken op feestdagen.</small></p>
+    </section>
+
+    <section>
+      <h2>Services</h2>
+      <ul>
+        <li>Click &amp; Collect</li>
+        <li>Personal Shopping (op afspraak)</li>
+        <li>Cadeauverpakking</li>
+        <li>Beauty treatments</li>
+        <li>Café/restaurant</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Ontdek de winkel</h2>
+      <p>Meerdere verdiepingen vol mode, beauty en wonen. Laat je inspireren door nieuwe collecties.</p>
+      <figure>
+        <img src="" alt="Interieur van de winkel (placeholder)">
+        <figcaption>Interieur</figcaption>
+      </figure>
+      <figure>
+        <img src="" alt="Cosmetica afdeling (placeholder)">
+        <figcaption>Beauty</figcaption>
+      </figure>
+    </section>
+
+    <section id="kaart">
+      <h2>Route &amp; parkeren</h2>
+      <p>Plan je route met je navigatie-app. Parkeer in een nabijgelegen parkeergarage.</p>
+      <div style="height:200px;border:1px solid #ccc;display:flex;align-items:center;justify-content:center;">
+        Kaart placeholder
+      </div>
+      <p><a href="https://maps.google.com/?q=Neude+1+Utrecht" target="_blank">Open in Google Maps</a></p>
+    </section>
+
+    <section>
+      <h2>Veelgestelde vragen</h2>
+      <details>
+        <summary>Kan ik online bestellingen in de winkel retourneren?</summary>
+        <p>Ja, dat kan bij de klantenservice met je orderbevestiging.</p>
+      </details>
+      <details>
+        <summary>Verkopen jullie cadeaubonnen?</summary>
+        <p>Ja, online en in de winkel beschikbaar.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 de Bijenkorf</p>
+    <p>
+      <a href="/privacy">Privacy</a> ·
+      <a href="/cookies">Cookies</a> ·
+      <a href="/voorwaarden">Voorwaarden</a>
+    </p>
+  </footer>
+
+  <style>
+    body { font-family: system-ui, sans-serif; line-height: 1.5; margin: 0 auto; padding: 16px; max-width: 900px; }
+    header { display: flex; align-items: center; gap: 16px; justify-content: space-between; padding-block: 8px; border-bottom: 1px solid #eee; }
+    header nav a { margin-right: 8px; }
+    table { border-collapse: collapse; width: 100%; max-width: 420px; }
+    th, td { padding: 6px 8px; border-bottom: 1px solid #eee; text-align: left; }
+    figure { margin: 0 0 16px 0; }
+    img { max-width: 100%; height: auto; background: #f4f4f4; }
+    footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #eee; font-size: .9rem; color: #555; }
+  </style>
 </body>
-	
 </html>
